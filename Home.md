@@ -8,6 +8,9 @@
 
 - [Androidアプリ開発のTableLayoutの使い方【初心者向け】](http://techacademy.jp/magazine/4450)
 
+# Widgets
+
+- [ListViewを使ってみる](http://azunobu.hatenablog.com/entry/2015/08/19/192400)
 # Attributes 
 
 - [Androidで使う「wrap_content」「fill_parent」「match_parent」の違いとは](http://www.agyou.com/technical/422.html)
