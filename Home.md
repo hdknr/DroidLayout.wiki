@@ -21,4 +21,5 @@
 
 # Files
 
+- [Androidでよく使うxmlまとめその1](http://tech.aainc.co.jp/archives/8166)
 - dimens.xml
