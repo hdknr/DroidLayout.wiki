@@ -11,9 +11,14 @@
 # Widgets
 
 - [ListViewを使ってみる](http://azunobu.hatenablog.com/entry/2015/08/19/192400)
+
 # Attributes 
 
 - [Androidで使う「wrap_content」「fill_parent」「match_parent」の違いとは](http://www.agyou.com/technical/422.html)
 ## layout_gravity
 
 - [重力（layout_gravity）](http://it-trick-java.appspot.com/android/c6004/page1060.html)
+
+# Files
+
+- dimens.xml
